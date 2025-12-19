@@ -1,4 +1,4 @@
-# HotpotQA Graph-RAG Pipeline
+# Graph-RAG Pipeline
 
 Hierarchical Graph-RAG pipeline for HotpotQA question answering.
 
